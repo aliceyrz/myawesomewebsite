@@ -1,0 +1,53 @@
+html {
+    cursor: url("./default.png") 16 15, auto;
+}
+
+a[href],
+button,
+label[for],
+summary,
+select,
+input:is([type="button"], [type="checkbox"], [type="color"], [type="file"], [type="radio"], [type="reset"], [type="submit"]),
+[role="button"],
+[role="link"],
+.cursor-pointer {
+    cursor: url("./pointer.png") 12 13, pointer;
+}
+
+textarea,
+input:not([type]),
+input:is([type="text"], [type="search"], [type="email"], [type="url"], [type="tel"], [type="password"], [type="number"]),
+[contenteditable]:not([contenteditable="false"]),
+.cursor-text {
+    cursor: url("./text.png") 13 16, text;
+}
+
+:disabled,
+[aria-disabled="true"],
+.cursor-not-allowed {
+    cursor: url("./not-allowed.png") 16 16, not-allowed;
+}
+
+.cursor-wait {
+    cursor: url("./wait.png") 9 8, wait;
+}
+
+.cursor-progress {
+    cursor: url("./progress.png") 16 16, progress;
+}
+
+.cursor-help {
+    cursor: url("./help.png") 21 22, help;
+}
+
+.cursor-ns-resize {
+    cursor: url("./ns-resize.png") 7 12, ns-resize;
+}
+
+.cursor-ew-resize {
+    cursor: url("./ew-resize.png") 15 14, ew-resize;
+}
+
+.cursor-pen {
+    cursor: url("./pen.png") 15 17, crosshair;
+}
