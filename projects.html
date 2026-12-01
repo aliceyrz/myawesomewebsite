@@ -1,0 +1,85 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>ALICE YIRAN ZHANG 🦄</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cursors/kirby-cursors.css">
+
+  <script src="script.js" defer></script>
+</head>
+
+<dialog id="photo-viewer" aria-label="Project previews">
+    <form method="dialog" class="photo-close">
+        <button type="submit">close</button>
+    </form>
+    
+    <img alt="">
+    
+    <div class="photo-controls">
+        <button type="button" id="photo-prev">prev</button>
+            <span id="photo-count" aria-live="polite"></span>
+        <button type="button" id="photo-next">next</button>
+    </div>
+</dialog>
+
+<body>
+    <nav>
+        <a href="index.html">home</a>
+        <a href="projects.html">work</a>
+        <a href="english.html">english</a>
+        <a href="interests.html">interests</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">resume</a>
+        <p style="text-align: right">i'm interested, <a href="mailto:az82@rice.edu" style="text-decoration: none;">let's chat</a></p>
+    </nav>
+
+    <!--hyperpop constellation-->
+    <div style="margin-top: 20px" class="project-row">
+        <article class="project-entry">
+            <h1 class="accent">hyperpop constellation</h1>
+            <p>an interactive mapping of hyperpop artists represented as stars</p>
+            
+            <dl class="project-details">
+                <dt>stack</dt>
+                <dd>Python, D3.js, last.fm API</dd>
+                <dt>concepts</dt>
+                <dd>BFS, Kruskal's algorithm, union-find</dd>
+            </dl>
+        </article>
+
+        <div class="project-images">
+            <button class="photo-stack" type="button" aria-label="view hyperpop constellation previews">
+                <img class="project-image"
+                    src="projects/hyperpop-constellation/imgs/landing-page.png">]
+                <img class="project-image"
+                    src="projects/hyperpop-constellation/imgs/utility6.png">
+                <img class="project-image"
+                    src="projects/hyperpop-constellation/imgs/utility5.png">
+                <img class="project-image"
+                    src="projects/hyperpop-constellation/imgs/utility4.png">
+                <img class="project-image"
+                    src="projects/hyperpop-constellation/imgs/utility2.png">
+            </button>
+        </div>
+    </div>
+    <div class="project-row">
+        <article class="project-entry">
+            <h1 class="accent">mini montages</h1>
+            <p>short compilations of videos i take on vacation with my camcorder,<br>enjoy the shaky camera work!</p>
+            <dl class="project-details">
+                <dt>taken in</dt>
+                <dd>DC (2024), China (2025)</dd>
+                <dt>equipment</dt>
+                <dd>my dad's old sony handycam (circa 2014)</dd>
+            </dl>
+        </article>
+        <dl class="project-details">
+            <dt><video class="project-image" width="200px" controls src="media/dc.mp4"></dt>
+            <dd><video class="project-image" width="200px" controls src="media/china.mp4"></dd>
+        </dl>
+    </div>
+</body>
